@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Spotter RouteShield — Weather-Aware Truck Routing
 
 A full-stack **React + Vite + Tailwind CSS + Leaflet** and **Django + Django REST Framework** web application that helps commercial truck drivers and dispatchers evaluate three alternative routes by sampling weather forecasts at each checkpoint's **estimated arrival time (ETA)**, applying **load-weight wind restrictions**, visualizing a **0–48 hour corridor weather heatmap**, and recommending the safest route.
@@ -225,3 +226,7 @@ npm run build
 - Public **OSRM** and **Nominatim** demo servers enforce usage/rate limits and do not apply commercial truck-specific bridge height or hazmat restrictions (for production heavy-duty truck restrictions, configure `ORS_API_KEY` with `driving-hgv` or a commercial routing engine like HERE/PC*MILER).
 - **Open-Meteo** hourly forecast data covers up to ~16 days from the current UTC date; trips scheduled beyond that horizon report `Unavailable` checkpoint weather.
 - Departure and checkpoint arrival timestamps are standardized in **UTC** to remain consistent across multi-timezone US freight corridors.
+=======
+# weather-aware-truck-routing
+Spotter Assignemnt 
+>>>>>>> fbf0bbb2134e56cb6207d59f3523b8f8c44b0ef6
