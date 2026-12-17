@@ -20,6 +20,9 @@ dist-ssr/
 .env.local
 .env.production
 
+# Netlify local state
+.netlify/
+
 # IDE / OS
 .vscode/
 .idea/
